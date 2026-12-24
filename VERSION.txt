@@ -1,4 +1,0 @@
-Little Us
-Versión: Prototipo 1 - 16
-Cambios: selección robusta, animación y colisión de personajes con muebles.
-Base: Prototipo 1 - 15.
